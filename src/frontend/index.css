@@ -1,0 +1,420 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Mona Sans (Display) ─────────────────────────────────────────────── */
+@font-face {
+  font-family: "Mona Sans";
+  src: url("/assets/fonts/Mona-Sans.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ── General Sans (Body) ─────────────────────────────────────────────── */
+@font-face {
+  font-family: "General Sans";
+  src: url("/assets/fonts/GeneralSans-Variable.woff2") format("woff2");
+  font-weight: 100 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  /* ═══════════════════════════════════════════════════════════
+     EXTRA DARK — default theme (industrial midnight)
+  ═══════════════════════════════════════════════════════════ */
+  :root,
+  [data-theme="extra-dark"] {
+    --radius: 0.375rem;
+
+    --background: 0.09 0.015 240;
+    --foreground: 0.94 0.01 220;
+
+    --card: 0.13 0.018 235;
+    --card-foreground: 0.94 0.01 220;
+
+    --popover: 0.13 0.018 235;
+    --popover-foreground: 0.94 0.01 220;
+
+    --primary: 0.55 0.15 220;
+    --primary-foreground: 0.98 0.005 220;
+
+    --secondary: 0.2 0.02 230;
+    --secondary-foreground: 0.88 0.01 220;
+
+    --muted: 0.16 0.015 230;
+    --muted-foreground: 0.58 0.02 220;
+
+    --accent: 0.75 0.18 195;
+    --accent-foreground: 0.1 0.015 220;
+
+    --destructive: 0.65 0.22 25;
+    --destructive-foreground: 0.98 0.005 0;
+
+    --border: 0.26 0.03 230;
+    --input: 0.2 0.025 230;
+    --ring: 0.55 0.15 220;
+
+    --chart-1: 0.55 0.15 220;
+    --chart-2: 0.75 0.18 195;
+    --chart-3: 0.65 0.14 260;
+    --chart-4: 0.7 0.16 175;
+    --chart-5: 0.5 0.12 200;
+
+    --sidebar: 0.11 0.015 238;
+    --sidebar-foreground: 0.94 0.01 220;
+    --sidebar-primary: 0.55 0.15 220;
+    --sidebar-primary-foreground: 0.98 0.005 220;
+    --sidebar-accent: 0.2 0.02 230;
+    --sidebar-accent-foreground: 0.88 0.01 220;
+    --sidebar-border: 0.26 0.03 230;
+    --sidebar-ring: 0.55 0.15 220;
+
+    /* Theme-specific surface colors */
+    --hero-bg: oklch(0.09 0.015 240);
+    --nav-bg: oklch(0.09 0.015 240 / 0.95);
+    --section-alt: oklch(0.09 0.015 240);
+    --footer-bg: oklch(0.07 0.01 240);
+    --footer-border: oklch(0.16 0.02 235);
+    --scrollbar-track: oklch(0.11 0.015 238);
+  }
+
+  /* ═══════════════════════════════════════════════════════════
+     LOW DARK — mid-tone dark steel
+  ═══════════════════════════════════════════════════════════ */
+  [data-theme="low-dark"] {
+    --radius: 0.375rem;
+
+    --background: 0.16 0.018 240;
+    --foreground: 0.95 0.01 220;
+
+    --card: 0.21 0.022 235;
+    --card-foreground: 0.95 0.01 220;
+
+    --popover: 0.21 0.022 235;
+    --popover-foreground: 0.95 0.01 220;
+
+    --primary: 0.55 0.15 220;
+    --primary-foreground: 0.98 0.005 220;
+
+    --secondary: 0.27 0.025 230;
+    --secondary-foreground: 0.9 0.01 220;
+
+    --muted: 0.24 0.02 230;
+    --muted-foreground: 0.65 0.025 220;
+
+    --accent: 0.75 0.18 195;
+    --accent-foreground: 0.1 0.015 220;
+
+    --destructive: 0.65 0.22 25;
+    --destructive-foreground: 0.98 0.005 0;
+
+    --border: 0.32 0.035 230;
+    --input: 0.28 0.028 230;
+    --ring: 0.55 0.15 220;
+
+    --chart-1: 0.55 0.15 220;
+    --chart-2: 0.75 0.18 195;
+    --chart-3: 0.65 0.14 260;
+    --chart-4: 0.7 0.16 175;
+    --chart-5: 0.5 0.12 200;
+
+    --sidebar: 0.18 0.018 238;
+    --sidebar-foreground: 0.95 0.01 220;
+    --sidebar-primary: 0.55 0.15 220;
+    --sidebar-primary-foreground: 0.98 0.005 220;
+    --sidebar-accent: 0.27 0.025 230;
+    --sidebar-accent-foreground: 0.9 0.01 220;
+    --sidebar-border: 0.32 0.035 230;
+    --sidebar-ring: 0.55 0.15 220;
+
+    --hero-bg: oklch(0.16 0.018 240);
+    --nav-bg: oklch(0.16 0.018 240 / 0.95);
+    --section-alt: oklch(0.13 0.015 240);
+    --footer-bg: oklch(0.12 0.014 240);
+    --footer-border: oklch(0.24 0.025 235);
+    --scrollbar-track: oklch(0.18 0.018 238);
+  }
+
+  /* ═══════════════════════════════════════════════════════════
+     LIGHT — light industrial
+  ═══════════════════════════════════════════════════════════ */
+  [data-theme="light"] {
+    --radius: 0.375rem;
+
+    --background: 0.97 0.005 220;
+    --foreground: 0.15 0.02 240;
+
+    --card: 1.0 0.002 0;
+    --card-foreground: 0.15 0.02 240;
+
+    --popover: 1.0 0.002 0;
+    --popover-foreground: 0.15 0.02 240;
+
+    --primary: 0.48 0.15 220;
+    --primary-foreground: 0.98 0.005 220;
+
+    --secondary: 0.9 0.012 230;
+    --secondary-foreground: 0.25 0.025 240;
+
+    --muted: 0.92 0.008 230;
+    --muted-foreground: 0.42 0.02 230;
+
+    --accent: 0.55 0.18 195;
+    --accent-foreground: 0.98 0.005 0;
+
+    --destructive: 0.58 0.22 25;
+    --destructive-foreground: 0.98 0.005 0;
+
+    --border: 0.82 0.012 230;
+    --input: 0.86 0.01 230;
+    --ring: 0.48 0.15 220;
+
+    --chart-1: 0.48 0.15 220;
+    --chart-2: 0.55 0.18 195;
+    --chart-3: 0.55 0.14 260;
+    --chart-4: 0.6 0.16 175;
+    --chart-5: 0.45 0.12 200;
+
+    --sidebar: 0.95 0.008 220;
+    --sidebar-foreground: 0.15 0.02 240;
+    --sidebar-primary: 0.48 0.15 220;
+    --sidebar-primary-foreground: 0.98 0.005 220;
+    --sidebar-accent: 0.9 0.012 230;
+    --sidebar-accent-foreground: 0.25 0.025 240;
+    --sidebar-border: 0.82 0.012 230;
+    --sidebar-ring: 0.48 0.15 220;
+
+    --hero-bg: oklch(0.97 0.005 220);
+    --nav-bg: oklch(0.97 0.005 220 / 0.95);
+    --section-alt: oklch(0.94 0.007 225);
+    --footer-bg: oklch(0.18 0.022 240);
+    --footer-border: oklch(0.28 0.028 235);
+    --scrollbar-track: oklch(0.9 0.008 230);
+  }
+
+  * {
+    @apply border-border;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  [data-theme="light"] {
+    color-scheme: light;
+  }
+
+  [data-theme="low-dark"],
+  [data-theme="extra-dark"],
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "General Sans", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 0.35s ease, color 0.35s ease;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Mona Sans", sans-serif;
+    font-weight: 700;
+  }
+}
+
+/* ── Theme transition ──────────────────────────────────────────────────── */
+*, *::before, *::after {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+/* Exceptions: things that should NOT transition */
+.no-transition,
+.no-transition *,
+canvas,
+video,
+img {
+  transition: none !important;
+}
+
+/* ── Industrial Grid Pattern Background ─────────────────────────────── */
+.grid-bg {
+  background-image:
+    linear-gradient(oklch(var(--border) / 0.35) 1px, transparent 1px),
+    linear-gradient(90deg, oklch(var(--border) / 0.35) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+.grid-bg-fine {
+  background-image:
+    linear-gradient(oklch(var(--border) / 0.2) 1px, transparent 1px),
+    linear-gradient(90deg, oklch(var(--border) / 0.2) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* ── Steel Gradient ─────────────────────────────────────────────────── */
+.steel-gradient {
+  background: linear-gradient(
+    135deg,
+    oklch(var(--background)) 0%,
+    oklch(var(--card)) 50%,
+    oklch(var(--background)) 100%
+  );
+}
+
+/* ── Glow Effects ────────────────────────────────────────────────────── */
+.glow-primary {
+  box-shadow: 0 0 40px oklch(var(--primary) / 0.3), 0 0 80px oklch(var(--primary) / 0.1);
+}
+
+.glow-accent {
+  box-shadow: 0 0 30px oklch(var(--accent) / 0.4), 0 0 60px oklch(var(--accent) / 0.15);
+}
+
+.text-gradient-steel {
+  background: linear-gradient(135deg, oklch(0.88 0.01 220), oklch(0.75 0.18 195));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+[data-theme="light"] .text-gradient-steel {
+  background: linear-gradient(135deg, oklch(0.25 0.03 230), oklch(0.48 0.15 220));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-accent {
+  background: linear-gradient(135deg, oklch(0.75 0.18 195), oklch(0.55 0.15 220));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+[data-theme="light"] .text-gradient-accent {
+  background: linear-gradient(135deg, oklch(0.55 0.18 195), oklch(0.42 0.15 220));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── Card hover lift ─────────────────────────────────────────────────── */
+.card-lift {
+  transition: transform 0.25s ease, box-shadow 0.25s ease !important;
+}
+.card-lift:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 20px 50px oklch(var(--primary) / 0.2), 0 4px 20px oklch(var(--background) / 0.6);
+}
+
+/* ── Scrollbar ────────────────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track, oklch(0.11 0.015 238));
+}
+::-webkit-scrollbar-thumb {
+  background: oklch(var(--border));
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: oklch(var(--primary));
+}
+
+/* ── Section labels ──────────────────────────────────────────────────── */
+.section-label {
+  font-family: "General Sans", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: oklch(var(--accent));
+}
+
+[data-theme="light"] .section-label {
+  color: oklch(0.45 0.18 195);
+}
+
+/* ── Stat number ─────────────────────────────────────────────────────── */
+.stat-number {
+  font-family: "Mona Sans", sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Shimmer animation for skeletons ─────────────────────────────────── */
+@keyframes shimmer {
+  0% { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(
+    90deg,
+    oklch(var(--muted)) 25%,
+    oklch(var(--card)) 50%,
+    oklch(var(--muted)) 75%
+  );
+  background-size: 800px 100%;
+  animation: shimmer 1.6s infinite linear;
+}
+
+/* ── Page slide transition container ─────────────────────────────────── */
+.page-container {
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* ── Theme toggle button ──────────────────────────────────────────────── */
+.theme-toggle-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  border: 1px solid oklch(var(--border));
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s !important;
+}
+
+.theme-toggle-btn:hover {
+  background: oklch(var(--muted));
+  border-color: oklch(var(--primary));
+}
+
+/* ── Light theme specific overrides ──────────────────────────────────── */
+[data-theme="light"] .hero-overlay {
+  background: linear-gradient(
+    to bottom,
+    oklch(0.97 0.005 220 / 0.1) 0%,
+    oklch(0.97 0.005 220 / 0.85) 100%
+  );
+}
+
+/* Ensure input fields have correct background in light mode */
+[data-theme="light"] input,
+[data-theme="light"] textarea,
+[data-theme="light"] select {
+  color-scheme: light;
+}
+
+/* 3D tilt card perspective container */
+.tilt-card-wrapper {
+  perspective: 1000px;
+  transform-style: preserve-3d;
+}
+
+/* Filter tab active indicator */
+.filter-tab-active {
+  background: oklch(var(--primary) / 0.15);
+  border-color: oklch(var(--primary));
+  color: oklch(var(--primary));
+}
